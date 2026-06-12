@@ -1,0 +1,28 @@
+Epoch [1/5] | Loss: 108.0256 | Val Accuracy: 0.7109
+Best model saved.
+Epoch [2/5] | Loss: 89.2396 | Val Accuracy: 0.7238
+Best model saved.
+Epoch [3/5] | Loss: 83.4152 | Val Accuracy: 0.7488
+Best model saved.
+Epoch [4/5] | Loss: 81.0784 | Val Accuracy: 0.7488
+Epoch [5/5] | Loss: 78.9893 | Val Accuracy: 0.7488
+
+==================================================
+Test Accuracy: 0.7272
+==================================================
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+           0     0.4595    0.2576    0.3301        66
+           1     0.4455    0.4369    0.4412       103
+           2     0.4569    0.4091    0.4317       220
+           3     0.2000    0.0435    0.0714        23
+           4     0.4560    0.3722    0.4099       223
+           5     0.8239    0.9105    0.8650      1341
+           6     1.0000    0.0345    0.0667        29
+
+    accuracy                         0.7272      2005
+   macro avg     0.5488    0.3520    0.3737      2005
+weighted avg     0.7067    0.7272    0.7068      2005
